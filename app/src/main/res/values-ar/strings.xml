@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">هروب السهم</string>
+    <string name="app_subtitle">متاهة العقل</string>
+    <string name="play">العب</string>
+    <string name="daily_challenge">التحدي اليومي</string>
+    <string name="levels">المراحل</string>
+    <string name="game_modes">أوضاع اللعب</string>
+    <string name="themes">السمات</string>
+    <string name="daily_reward">مكافأة يومية</string>
+    <string name="achievements">الإنجازات</string>
+    <string name="settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+    <string name="pause">إيقاف</string>
+    <string name="paused">متوقف مؤقتًا</string>
+    <string name="resume">استئناف</string>
+    <string name="restart">إعادة</string>
+    <string name="undo">تراجع</string>
+    <string name="hint">تلميح</string>
+    <string name="main_menu">القائمة الرئيسية</string>
+    <string name="level_complete">اكتملت المرحلة</string>
+    <string name="next_level">المرحلة التالية</string>
+    <string name="replay">إعادة اللعب</string>
+    <string name="game_over">انتهت اللعبة</string>
+    <string name="rankings">التصنيف</string>
+    <string name="no_wifi">لا يوجد واي فاي</string>
+</resources>

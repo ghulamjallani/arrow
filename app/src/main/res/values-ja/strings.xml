@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">マインドメイズ</string>
+    <string name="play">プレイ</string>
+    <string name="daily_challenge">デイリー挑戦</string>
+    <string name="levels">レベル</string>
+    <string name="game_modes">モード</string>
+    <string name="themes">テーマ</string>
+    <string name="daily_reward">毎日報酬</string>
+    <string name="achievements">実績</string>
+    <string name="settings">設定</string>
+    <string name="back">戻る</string>
+    <string name="pause">一時停止</string>
+    <string name="paused">一時停止中</string>
+    <string name="resume">再開</string>
+    <string name="restart">リスタート</string>
+    <string name="undo">元に戻す</string>
+    <string name="hint">ヒント</string>
+    <string name="main_menu">メニュー</string>
+    <string name="level_complete">クリア！</string>
+    <string name="next_level">次のレベル</string>
+    <string name="replay">もう一度</string>
+    <string name="game_over">ゲームオーバー</string>
+</resources>

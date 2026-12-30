@@ -1,0 +1,76 @@
+{
+  "entities": {
+    "RankingEntry": {
+      "title": "RankingEntry",
+      "description": "Public non-PII player leaderboard entry synced after Google Sign-In.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID matching the document ID."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public player display name (1 to 40 characters)."
+        },
+        "avatarUrl": {
+          "type": "string",
+          "description": "Optional public avatar image URL (omitted when null)."
+        },
+        "highestLevel": {
+          "type": "integer",
+          "description": "Highest level reached by the player (1 to 10000)."
+        },
+        "levelsCompleted": {
+          "type": "integer",
+          "description": "Total completed levels (0 to 10000)."
+        },
+        "totalStars": {
+          "type": "integer",
+          "description": "Total earned stars across levels (0 to 30000)."
+        },
+        "bestTimeSeconds": {
+          "type": "integer",
+          "description": "Fastest single-level completion time in seconds (0 if none yet)."
+        },
+        "totalTimeSeconds": {
+          "type": "integer",
+          "description": "Cumulative completion time in seconds across recorded levels."
+        },
+        "rankTier": {
+          "type": "string",
+          "enum": ["BRONZE", "SILVER", "GOLD", "PLATINUM", "DIAMOND", "LEGEND"],
+          "description": "Rank division computed from totalStars and levelsCompleted."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last sync timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "highestLevel",
+        "levelsCompleted",
+        "totalStars",
+        "bestTimeSeconds",
+        "totalTimeSeconds",
+        "rankTier",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/rankings/{userId}": {
+      "schema": { "$ref": "#/entities/RankingEntry" },
+      "description": "Shared multi-user leaderboard rankings grouped by rankTier (zero PII stored)."
+    }
+  }
+}

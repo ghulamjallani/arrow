@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">Gedankenlabyrinth</string>
+    <string name="play">Spielen</string>
+    <string name="daily_challenge">Tagesrätsel</string>
+    <string name="levels">Level</string>
+    <string name="game_modes">Spielmodi</string>
+    <string name="themes">Designs</string>
+    <string name="daily_reward">Tagesbonus</string>
+    <string name="achievements">Erfolge</string>
+    <string name="settings">Einstellungen</string>
+    <string name="back">Zurück</string>
+    <string name="pause">Pause</string>
+    <string name="paused">Pausiert</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="restart">Neustart</string>
+    <string name="undo">Rückgängig</string>
+    <string name="hint">Tipp</string>
+    <string name="main_menu">Hauptmenü</string>
+    <string name="level_complete">Level Geschafft</string>
+    <string name="next_level">Nächstes Level</string>
+    <string name="replay">Nochmal</string>
+    <string name="game_over">Spiel Vorbei</string>
+</resources>

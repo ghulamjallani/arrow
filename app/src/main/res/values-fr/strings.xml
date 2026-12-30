@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">Labyrinthe d\'Esprit</string>
+    <string name="play">Jouer</string>
+    <string name="daily_challenge">Défi du Jour</string>
+    <string name="levels">Niveaux</string>
+    <string name="game_modes">Modes</string>
+    <string name="themes">Thèmes</string>
+    <string name="daily_reward">Bonus Jour</string>
+    <string name="achievements">Succès</string>
+    <string name="settings">Paramètres</string>
+    <string name="back">Retour</string>
+    <string name="pause">Pause</string>
+    <string name="paused">En pause</string>
+    <string name="resume">Reprendre</string>
+    <string name="restart">Rejouer</string>
+    <string name="undo">Annuler</string>
+    <string name="hint">Indice</string>
+    <string name="main_menu">Menu Principal</string>
+    <string name="level_complete">Niveau Terminé</string>
+    <string name="next_level">Niveau Suivant</string>
+    <string name="replay">Rejouer</string>
+    <string name="game_over">Partie Terminée</string>
+</resources>

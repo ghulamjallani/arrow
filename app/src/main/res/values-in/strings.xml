@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">Labirin Pikiran</string>
+    <string name="play">Main</string>
+    <string name="daily_challenge">Tantangan Harian</string>
+    <string name="levels">Level</string>
+    <string name="game_modes">Mode Game</string>
+    <string name="themes">Tema</string>
+    <string name="daily_reward">Hadiah Harian</string>
+    <string name="achievements">Pencapaian</string>
+    <string name="settings">Pengaturan</string>
+    <string name="back">Kembali</string>
+    <string name="pause">Jeda</string>
+    <string name="paused">Dijeda</string>
+    <string name="resume">Lanjutkan</string>
+    <string name="restart">Ulangi</string>
+    <string name="undo">Urungkan</string>
+    <string name="hint">Petunjuk</string>
+    <string name="main_menu">Menu Utama</string>
+    <string name="level_complete">Level Selesai</string>
+    <string name="next_level">Level Berikutnya</string>
+    <string name="replay">Main Lagi</string>
+    <string name="game_over">Permainan Berakhir</string>
+</resources>

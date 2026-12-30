@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">Zihin Labirenti</string>
+    <string name="play">Oyna</string>
+    <string name="daily_challenge">Günlük Görev</string>
+    <string name="levels">Seviyeler</string>
+    <string name="game_modes">Oyun Modları</string>
+    <string name="themes">Temalar</string>
+    <string name="daily_reward">Günlük Ödül</string>
+    <string name="achievements">Başarımlar</string>
+    <string name="settings">Ayarlar</string>
+    <string name="back">Geri</string>
+    <string name="pause">Duraklat</string>
+    <string name="paused">Duraklatıldı</string>
+    <string name="resume">Devam Et</string>
+    <string name="restart">Yeniden Başla</string>
+    <string name="undo">Geri Al</string>
+    <string name="hint">İpucu</string>
+    <string name="main_menu">Ana Menü</string>
+    <string name="level_complete">Seviye Tamamlandı</string>
+    <string name="next_level">Sonraki Seviye</string>
+    <string name="replay">Tekrar</string>
+    <string name="game_over">Oyun Bitti</string>
+</resources>

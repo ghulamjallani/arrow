@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">Labirinto Mental</string>
+    <string name="play">Jogar</string>
+    <string name="daily_challenge">Desafio Diário</string>
+    <string name="levels">Níveis</string>
+    <string name="game_modes">Modos</string>
+    <string name="themes">Temas</string>
+    <string name="daily_reward">Recompensa</string>
+    <string name="achievements">Conquistas</string>
+    <string name="settings">Configurações</string>
+    <string name="back">Voltar</string>
+    <string name="pause">Pausar</string>
+    <string name="paused">Pausado</string>
+    <string name="resume">Continuar</string>
+    <string name="restart">Reiniciar</string>
+    <string name="undo">Desfazer</string>
+    <string name="hint">Dica</string>
+    <string name="main_menu">Menu Principal</string>
+    <string name="level_complete">Nível Concluído</string>
+    <string name="next_level">Próximo Nível</string>
+    <string name="replay">Jogar Novamente</string>
+    <string name="game_over">Fim de Jogo</string>
+</resources>

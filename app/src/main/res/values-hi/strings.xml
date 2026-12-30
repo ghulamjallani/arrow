@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">एरो एस्केप</string>
+    <string name="app_subtitle">माइंड मेज़</string>
+    <string name="play">खेलें</string>
+    <string name="daily_challenge">दैनिक चुनौती</string>
+    <string name="levels">लेवल</string>
+    <string name="game_modes">गेम मोड</string>
+    <string name="themes">थीम</string>
+    <string name="daily_reward">दैनिक इनाम</string>
+    <string name="achievements">उपलब्धियाँ</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="back">वापस</string>
+    <string name="pause">रोकें</string>
+    <string name="paused">रुका हुआ</string>
+    <string name="resume">जारी रखें</string>
+    <string name="restart">पुनः शुरू</string>
+    <string name="undo">पूर्ववत</string>
+    <string name="hint">संकेत</string>
+    <string name="main_menu">मुख्य मेनू</string>
+    <string name="level_complete">लेवल पूरा</string>
+    <string name="next_level">अगला लेवल</string>
+    <string name="replay">फिर खेलें</string>
+    <string name="game_over">गेम ओवर</string>
+</resources>

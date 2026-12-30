@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="app_subtitle">思维迷宫</string>
+    <string name="play">开始</string>
+    <string name="daily_challenge">每日挑战</string>
+    <string name="levels">关卡</string>
+    <string name="game_modes">模式</string>
+    <string name="themes">主题</string>
+    <string name="daily_reward">每日奖励</string>
+    <string name="achievements">成就</string>
+    <string name="settings">设置</string>
+    <string name="back">返回</string>
+    <string name="pause">暂停</string>
+    <string name="paused">已暂停</string>
+    <string name="resume">继续</string>
+    <string name="restart">重玩</string>
+    <string name="undo">撤销</string>
+    <string name="hint">提示</string>
+    <string name="main_menu">主菜单</string>
+    <string name="level_complete">关卡完成</string>
+    <string name="next_level">下一关</string>
+    <string name="replay">重玩</string>
+    <string name="game_over">游戏结束</string>
+</resources>

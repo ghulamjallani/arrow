@@ -1,0 +1,104 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny everything
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidRankTier(tier) {
+      return tier in ['BRONZE', 'SILVER', 'GOLD', 'PLATINUM', 'DIAMOND', 'LEGEND'];
+    }
+
+    function isValidRankingEntry(data) {
+      return data.userId is string &&
+             data.userId.size() >= 1 &&
+             data.userId.size() <= 128 &&
+             data.displayName is string &&
+             data.displayName.size() >= 1 &&
+             data.displayName.size() <= 40 &&
+             (!('avatarUrl' in data) || data.avatarUrl == null || (data.avatarUrl is string && data.avatarUrl.size() <= 500)) &&
+             data.highestLevel is int &&
+             data.highestLevel >= 1 &&
+             data.highestLevel <= 15000 &&
+             data.levelsCompleted is int &&
+             data.levelsCompleted >= 0 &&
+             data.levelsCompleted <= 15000 &&
+             data.totalStars is int &&
+             data.totalStars >= 0 &&
+             data.totalStars <= 45000 &&
+             data.bestTimeSeconds is int &&
+             data.bestTimeSeconds >= 0 &&
+             data.bestTimeSeconds <= 86400 &&
+             data.totalTimeSeconds is int &&
+             data.totalTimeSeconds >= 0 &&
+             data.totalTimeSeconds <= 100000000 &&
+             isValidRankTier(data.rankTier);
+    }
+
+    // Shared public-to-authenticated leaderboard (zero PII: no email, phone, or address)
+    match /rankings/{userId} {
+      allow get: if isSignedIn() && isValidId(userId);
+
+      // Bounded list query enforcing valid rankTier schema predicate
+      allow list: if isSignedIn() &&
+                     resource.data.rankTier in ['BRONZE', 'SILVER', 'GOLD', 'PLATINUM', 'DIAMOND', 'LEGEND'];
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'userId', 'displayName', 'highestLevel', 'levelsCompleted',
+                         'totalStars', 'bestTimeSeconds', 'totalTimeSeconds',
+                         'rankTier', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'displayName', 'avatarUrl', 'highestLevel', 'levelsCompleted',
+                         'totalStars', 'bestTimeSeconds', 'totalTimeSeconds',
+                         'rankTier', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidRankingEntry(incoming()) &&
+                       incoming().createdAt is timestamp &&
+                       incoming().createdAt <= request.time &&
+                       incoming().updatedAt is timestamp &&
+                       incoming().updatedAt <= request.time;
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       isValidRankingEntry(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().updatedAt is timestamp &&
+                       incoming().updatedAt <= request.time &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'displayName', 'avatarUrl', 'highestLevel', 'levelsCompleted',
+                         'totalStars', 'bestTimeSeconds', 'totalTimeSeconds',
+                         'rankTier', 'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId;
+    }
+  }
+}

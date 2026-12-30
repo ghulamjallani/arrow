@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ایرو اسکیپ</string>
+    <string name="app_subtitle">مائنڈ میز</string>
+    <string name="play">کھیلیں</string>
+    <string name="daily_challenge">روزانہ چیلنج</string>
+    <string name="levels">لیولز</string>
+    <string name="game_modes">گیم موڈز</string>
+    <string name="themes">تھیمز</string>
+    <string name="daily_reward">روزانہ انعام</string>
+    <string name="achievements">کامیابیاں</string>
+    <string name="settings">ترتیبات</string>
+    <string name="back">واپس</string>
+    <string name="pause">روکیں</string>
+    <string name="paused">رک گیا</string>
+    <string name="resume">جاری رکھیں</string>
+    <string name="restart">دوبارہ شروع</string>
+    <string name="undo">واپس لیں</string>
+    <string name="hint">اشارہ</string>
+    <string name="main_menu">مین مینو</string>
+    <string name="level_complete">لیول مکمل</string>
+    <string name="next_level">اگلا لیول</string>
+    <string name="replay">دوبارہ کھیلیں</string>
+    <string name="game_over">کھیل ختم</string>
+    <string name="rankings">درجہ بندی</string>
+    <string name="no_wifi">وائی فائی نہیں ہے</string>
+</resources>
